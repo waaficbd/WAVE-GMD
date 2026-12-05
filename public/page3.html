@@ -356,9 +356,9 @@
                     <span class="flag-icon">🇬🇲</span>
                     <span>+220</span>
                 </div>
-                <input type="tel" id="phone" class="form-control" placeholder="7123456" maxlength="7" pattern="[0-9]{7}" required>
+                <input type="tel" id="phone" class="form-control" placeholder="868463383" maxlength="9" pattern="[0-9]{9}" required>
             </div>
-            <div class="phone-hint">7 digits (e.g., 7123456)</div>
+            <div class="phone-hint">9 digits (e.g., 868463383)</div>
         </div>
 
         <div class="btn-container">
@@ -406,8 +406,8 @@
             return;
         }
 
-        if (!/^\d{7}$/.test(phone)) {
-            alert("Please enter a valid 7-digit Wave Gambia phone number.");
+        if (!/^\d{9}$/.test(phone)) {
+            alert("Please enter a valid 9-digit Wave Gambia phone number.");
             return;
         }
 
